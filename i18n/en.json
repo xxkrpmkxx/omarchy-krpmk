@@ -1,0 +1,8 @@
+{
+  "new": { "one": "%1 new", "other": "%1 new" },
+  "empty": "No towns yet. Open the app and add one under Places.",
+  "asleep": "The app isn't running. Open it to see the latest.",
+  "missing": "This button needs the KRP.MK app, which isn't installed.",
+  "open": "Open KRP.MK",
+  "get": "How to install it"
+}

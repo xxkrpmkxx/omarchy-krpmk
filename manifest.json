@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.xxkrpmkxx.krpmk",
+  "name": "KRP.MK",
+  "version": "1.0.0",
+  "author": "xxkrpmkxx",
+  "license": "MIT",
+  "description": "The latest from the towns you watch in KRP.MK Radio & Intelligence",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "KRP.MK", "description": "The latest from the towns you watch", "category": "Tools", "allowMultiple": false, "defaultSection": "right" }
+}

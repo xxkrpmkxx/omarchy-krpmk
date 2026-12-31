@@ -1,0 +1,8 @@
+{
+  "new": { "one": "%1 ny", "other": "%1 nya" },
+  "empty": "Inga städer än. Öppna appen och lägg till en under Places.",
+  "asleep": "Appen är inte igång. Öppna den för att se det senaste.",
+  "missing": "Knappen behöver appen KRP.MK, som inte är installerad.",
+  "open": "Öppna KRP.MK",
+  "get": "Så installerar du den"
+}
