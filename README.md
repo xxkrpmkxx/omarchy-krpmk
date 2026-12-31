@@ -12,10 +12,9 @@ A button for [KRP.MK Radio & Intelligence](https://github.com/xxkrpmkxx/krp.mk).
 The button needs the app. This is the version it was checked with; it takes `uv`, and Node 24 with npm (or `mise`), to build:
 
 ```bash
-git clone --no-checkout https://github.com/xxkrpmkxx/krp.mk
-cd krp.mk
-git checkout --detach 00af681121fe037804fd557a578ad2553ecb5736
-bin/install
+git clone --no-checkout https://github.com/xxkrpmkxx/krp.mk && cd krp.mk &&
+  git checkout --detach 00af681121fe037804fd557a578ad2553ecb5736 &&
+  bin/install
 ```
 
 Then the button:
